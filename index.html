@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bill Gates - Exposición con Iconos</title>
+<style>
+  @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
+
+  body {
+    font-family: Arial, sans-serif;
+    background-color: #d6e6f2; /* Azul pastel */
+    margin: 0;
+    padding: 20px;
+    color: #1a3d6d;
+  }
+  .container {
+    background-color: #f0f8ff; /* fondo blanco azulado */
+    border-radius: 15px;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    box-shadow: 0 8px 16px rgba(26, 61, 109, 0.2);
+  }
+  .header {
+    background-color: #7ea9e1; /* azul pastel más vivo */
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+  }
+  .header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+  }
+  .header div {
+    font-weight: bold;
+  }
+  .header h1 {
+    font-size: 2.2rem;
+    margin: 0;
+    color: #003366;
+  }
+  .header p {
+    margin: 5px 0 0 0;
+    font-size: 1.1rem;
+    color: #133a6f;
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    color: #1a3d6d;
+  }
+  .content h2 {
+    font-size: 1.3rem;
+    border-bottom: 2px solid #7ea9e1;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .content h2 i {
+    color: #4a7ebd;
+    font-size: 1.4rem;
+  }
+  .section {
+    line-height: 1.5;
+  }
+  .section ul {
+    padding-left: 20px;
+  }
+  .section ul li {
+    margin-bottom: 12px;
+  }
+  .medios img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+  .redes ul li, .trayectoria ul li {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 25px;
+  }
+  .redes ul li::before, .trayectoria ul li::before {
+    content: "\2022";
+    color: #4a7ebd;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+  }
+
+  .trayectoria ul {
+    display: flex;
+    gap: 20px;
+    justify-content: start;
+    padding-left: 0;
+  }
+  .trayectoria ul li {
+    text-align: center;
+    padding-left: 0;
+    margin-bottom: 0;
+  }
+  .trayectoria ul li i {
+    font-size: 2rem;
+    color: #4a7ebd;
+    margin-bottom: 6px;
+  }
+
+  .trayectoria ul li span {
+    font-size: 0.85rem;
+  }
+
+  @media (max-width: 700px) {
+    .content {
+      grid-template-columns: 1fr;
+    }
+    .trayectoria ul {
+      justify-content: center;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Bill_Gates_2018.jpg/440px-Bill_Gates_2018.jpg" alt="Bill Gates" />
+      <div>
+        <h1>BILL GATES</h1>
+        <p>Co-Fundador de Microsoft y Filántropo Global</p>
+      </div>
+    </header>
+    <div class="content">
+
+      <section class="section que-comunica">
+        <h2><i class="fas fa-comment-dots"></i> ¿Qué comunica?</h2>
+        <h3><i class="fas fa-user"></i> Imagen personal</h3>
+        <ul>
+          <li>Proyección de inteligencia, análisis y responsabilidad social.</li>
+          <li>Transmite confianza y compromiso con la innovación tecnológica y filantropía.</li>
+        </ul>
+        <h3><i class="fas fa-microphone"></i> Forma de hablar</h3>
+        <ul>
+          <li>Clara, pausada, didáctica y accesible, explicando conceptos complejos de tecnología y salud.</li>
+          <li>Uso de ejemplos y datos que generan credibilidad.</li>
+        </ul>
+      </section>
+
+      <section class="section redes">
+        <h2><i class="fab fa-twitter"></i> Redes Sociales</h2>
+        <ul>
+          <li><strong>Estrategia comunicativa:</strong> Liderazgo intelectual en tecnología, salud global y clima.</li>
+          <li><strong>Transparencia con su público:</strong> Comparte información sobre avances filantrópicos y científicos.</li>
+        </ul>
+      </section>
+
+      <section class="section trayectoria">
+        <h2><i class="fas fa-briefcase"></i> Trayectoria profesional</h2>
+        <ul>
+          <li><i class="fas fa-laptop-code"></i><br /><span>Co-fundó Microsoft</span></li>
+          <li><i class="fas fa-hand-holding-heart"></i><br /><span>Filantropía global</span></li>
+          <li><i class="fas fa-globe-americas"></i><br /><span>Educación y salud pública</span></li>
+          <li><i class="fas fa-leaf"></i><br /><span>Sostenibilidad y clima</span></li>
+        </ul>
+      </section>
+
+      <section class="section medios">
+        <h2><i class="fas fa-newspaper"></i> Medios de comunicación</h2>
+        <p>Los medios destacan a Bill Gates como un genio de la tecnología y uno de los filántropos más influyentes, resaltando su aporte a la difusión de energías renovables y el combate a enfermedades globales.</p>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Bill_Gates_-_Bloomberg_%282016%29_cropped.jpg" alt="Artículo Bill Gates en medios" />
+      </section>
+
+    </div>
+  </div>
+  
+  <!-- FontAwesome Script (Alternativa para íconos si no se usa CDN externo) -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>
